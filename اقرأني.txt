@@ -1,0 +1,4 @@
+الموقع جاهز ومربوط بمشروع Supabase. ارفع محتويات هذا المجلد إلى Cloudflare Pages (Direct Upload).
+قبل الاستخدام فعّل من Supabase: Authentication > Sign In / Providers
+  1) Email: عطّل Confirm email
+  2) Allow anonymous sign-ins: فعّله (للدخول كضيف)
